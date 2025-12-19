@@ -9,7 +9,7 @@ from selenium.common.exceptions import NoSuchElementException
 from selenium.common.exceptions import TimeoutException
 import time
 from testfunctions import *
-from azar_dic import *
+from And_App_Locators_dic import *
 
 device_no = Connect_Device()
 print(device_no)
