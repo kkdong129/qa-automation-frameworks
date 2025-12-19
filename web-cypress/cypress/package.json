@@ -1,0 +1,19 @@
+{
+  "name": "kemi-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "cypress": "cypress open",
+    "cypress:headless": "cypress run",
+    "e2e": "start-server-and-test start http://localhost:9800 cypress",
+    "e2e:headless": "start-server-and-test start http://localhost:9800 cypress:headless",
+    "cypress:profile": "cypress run --spec cypress/integration/Profile/Profile.spec.js",
+    "cypress:sidemenu": "cypress run --spec cypress/integration/SideMenu/SideMenu.spec.js",
+    "cypress:card": "cypress run --spec cypress/integration/Card/Card.spec.js",
+    "cypress:etc": "cypress run --spec cypress/integration/ETC/ETC.spec.js",
+    "cypress:onboarding": "cypress run --spec cypress/integration/Onboarding/Onboarding.spec.js"
+  },
+  "devDependencies": {
+    "cypress": "^10.4.0"
+  }
+}
